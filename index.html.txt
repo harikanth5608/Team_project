@@ -5,10 +5,11 @@
     <title>Student Management</title>
 </head>
 <body>
-    <h1>Welcome to Student Management System</h1>
+    <h1>Welcome to Student Management System</h2>
 <p> changes made by hariharan</p>
     <h2>GitHub Practical Project</h2>
     <p>My First GitHub Project</p>
     <p>This line is created by Kanishkar</p>
+<p>editing by hari<\p>
 </body>
 </html>
